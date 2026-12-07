@@ -53,7 +53,7 @@ export default defineComponent({
         },
         {
           name: "GastroSwin-Q: Quantization-Aware Hierarchical Vision Transformer for Efficient Gastrointestinal Endoscopic Image Classification",
-          desc: "Designed a hierarchical vision transformer for automated classification of 19-class endoscopic image categories using the GastroVision dataset. The model integrates varied-size window attention and overlapped patch embedding to capture multi-scale visual features. INT8 quantization-aware training reduces model size by approximately 74% relative to the full-precision Swin-T baseline, while Grad-CAM provides visual explanations of classification decisions.",
+          desc: "Designed a hierarchical vision transformer for automated classification of 19-class endoscopic image categories using the GastroVision dataset. The model integrates varied-size window attention and overlapped patch embedding to capture multi-scale visual features. INT8 quantization-aware training reduces model size by approximately 74% relative to the full-precision GastroSwin (Swin-T backbone + VSA + OPE) latency by ~ 3 miliseconds, while Grad-CAM provides visual explanations of classification decisions.",
           github: "",
           demo: "",
           paper: "",
