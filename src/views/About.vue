@@ -47,7 +47,7 @@
       <p>
         Here is my
         <a
-          href="https://drive.google.com/file/d/1bPc4VpecCHwViR9Sj_7yezgX284OsMlS/view?usp=share_link"
+          href="https://samiulbari46.github.io/CV.pdf"
           >resume</a
         >.
       </p>
@@ -101,6 +101,7 @@ h1 {
   color: #111827;
   font-size: 30px;
   font-weight: 700;
+  font-family: "Times New Roman", serif;
   margin-bottom: 22px;
 }
 
@@ -108,6 +109,7 @@ h2 {
   color: #111827;
   font-size: 21px;
   font-weight: 700;
+  font-family: "Times New Roman", serif;
   margin-bottom: 12px;
 }
 
