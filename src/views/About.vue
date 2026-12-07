@@ -118,6 +118,7 @@ li {
   color: #374151;
   font-size: 16px;
   line-height: 1.65;
+  font-family: "Times New Roman", serif;
 }
 
 p + p {
