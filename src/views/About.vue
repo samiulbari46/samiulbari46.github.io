@@ -13,12 +13,11 @@
     in the
     <strong>Edge and Biomedical Intelligence (EBMI) Laboratory</strong>.
     My research focuses on intelligent computational methods
-    and hardware-efficient AI systems, with applications in
-    healthcare, biomedical engineering, and edge technologies.
+    and hardware-efficient AI systems for healthcare applications.
   </p>
 
   <p>
-    In addition to my research responsibilities, I also woking as a
+    In addition to my research responsibilities, I have also worked as a
     <strong>Teaching Assistant</strong>
     in the Department of Electrical and Computer Engineering
     at UTEP, where I contribute to undergraduate engineering
