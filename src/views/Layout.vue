@@ -110,13 +110,22 @@
           />
         </div>
         <div style="margin-top: 20px; margin-left: 20px">
-          <p style="margin-bottom: 0px"><b>Samiul Bari</b></p>
-          <p style="font-size: 10px">
-            <b>Ph.D. Student, Electrical and Computer Engineering, UTEP</b>
-          </p>
-          <p style="font-size: 10px">
-            <b>Efficient AI, AI Hardware Acceleration, Biomedical AI</b>
-          </p>
+  <p style="font-family: 'Times New Roman', serif;
+            font-size: 24px;
+            margin-bottom: 5px;">
+    <b>Samiul Bari</b>
+  </p>
+
+  <p style="font-family: 'Times New Roman', serif;
+            font-size: 16px;
+            margin-bottom: 10px;">
+    <b>Ph.D. Student, Electrical and Computer Engineering, UTEP</b>
+  </p>
+
+  <p style="font-family: 'Times New Roman', serif;
+            font-size: 16px;">
+    <b>Efficient AI, AI Hardware Acceleration, Biomedical AI</b>
+  </p>
 
           <br />
           <p
