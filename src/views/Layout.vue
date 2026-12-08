@@ -29,10 +29,10 @@
       <div class="col" style="margin: auto">
         <div>
           <p style="margin-bottom: 0px"><b>Samiul Bari</b></p>
-          <p style="font-size: 10px">
+          <p style="font-size: 20px">
             <b>Ph.D. in Electrical and Computer Engineering, University of Texas at El Paso</b>
           </p>
-          <p style="font-size: 10px">
+          <p style="font-size: 20px">
             <b>Efficient AI in Healthcare and Biomedicine</b>
           </p>
 
