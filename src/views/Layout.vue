@@ -119,12 +119,13 @@
   <p style="font-family: 'Times New Roman', serif;
             font-size: 16px;
             margin-bottom: 10px;">
-    <b>Ph.D. Student, Electrical and Computer Engineering, UTEP</b>
+    Ph.D. Student, Electrical and Computer Engineering
+    University of Texas at El Paso
   </p>
 
   <p style="font-family: 'Times New Roman', serif;
-            font-size: 16px;">
-    <b>Efficient AI, AI Hardware Acceleration, Biomedical AI</b>
+            font-size: 12px;">
+    Efficient AI, AI Hardware Acceleration, Biomedical AI
   </p>
 
           <br />
