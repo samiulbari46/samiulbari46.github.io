@@ -1,45 +1,53 @@
+
 <template>
   <main class="page">
     <section class="hero">
       <h1>Samiul Bari</h1>
+
       <p class="subtitle">
         Ph.D. student in Electrical and Computer Engineering at University of Texas at El Paso, working on
         Wearable Edge AI systems and efficient AI for healthcare applications.
       </p>
+
       <p>
-        My current research focuses on <strong>efficient artificial intelligence</strong>, with an emphasis on 
-        <strong>deep learning model compression, quantization, pruning, and AI hardware acceleration</strong>. I am particularly 
+        My current research focuses on efficient artificial intelligence, with an emphasis on 
+        deep learning model compression, quantization, pruning, and AI hardware acceleration. I am particularly 
         interested in developing computationally efficient and robust deep learning architectures for deployment on 
-        resource-constrained edge devices. My research also explores <strong>multimodal AI, time-series modeling, AI-augmented medical devices, 
-        and digital twins of human physiology</strong>, with applications in biomedical signal analysis, physiological monitoring, and 
+        resource-constrained edge devices. My research also explores multimodal AI, time-series modeling, AI-augmented medical devices, 
+        and digital twins of human physiology, with applications in biomedical signal analysis, physiological monitoring, and 
         personalized healthcare.
       </p>
+
       <nav class="links" aria-label="Profile links">
-        <a class="pill-link" href="/CV.pdf" target="_blank" rel="noopener"
-          >Resume</a
-        >
+        <a
+          class="pill-link"
+          href="/CV.pdf"
+          target="_blank"
+          rel="noopener"
+        >Resume</a>
+
         <a
           class="pill-link"
           href="https://github.com/samiulbari46"
           target="_blank"
           rel="noopener"
-          >GitHub</a
-        >
+        >GitHub</a>
+
         <a
           class="pill-link"
           href="https://www.linkedin.com/in/samiul-bari-52557114b/"
           target="_blank"
           rel="noopener"
-          >LinkedIn</a
-        >
+        >LinkedIn</a>
       </nav>
     </section>
 
     <section class="section-block">
       <h2>Research Interests</h2>
+
       <ul class="compact-list">
         <li>
-          <strong>Efficient Artificial Intelligence:</strong>
+          Efficient Artificial Intelligence:
           Development of computationally efficient AI models through
           model compression, quantization, pruning, and optimization
           to reduce computational complexity, memory requirements,
@@ -47,7 +55,7 @@
         </li>
 
         <li>
-          <strong>Multimodal AI and Time-Series Modeling:</strong>
+          Multimodal AI and Time-Series Modeling:
           Development of deep learning architectures for analyzing
           multimodal data and temporal patterns, with applications
           in biomedical signal processing, computer vision,
@@ -55,7 +63,7 @@
         </li>
 
         <li>
-          <strong>AI Hardware Acceleration:</strong>
+          AI Hardware Acceleration:
           Design and optimization of hardware-efficient AI
           architectures using FPGA, GPU, and edge computing
           platforms for low-latency, energy-efficient,
@@ -63,7 +71,7 @@
         </li>
 
         <li>
-          <strong>AI-Augmented Medical Devices:</strong>
+          AI-Augmented Medical Devices:
           Integration of artificial intelligence with medical
           devices, wearable sensors, and embedded systems
           to support physiological monitoring, automated
@@ -71,7 +79,7 @@
         </li>
 
         <li>
-          <strong>Digital Twins of Human Physiology:</strong>
+          Digital Twins of Human Physiology:
           Development of computational and AI-driven digital
           twins that integrate physiological models, patient-specific
           data, and predictive analytics to simulate physiological
@@ -84,10 +92,16 @@
 
 
 <style scoped>
+
 .page {
+  font-family: "Times New Roman", Times, serif;
   max-width: 860px;
   margin: 48px 72px 64px 0;
   text-align: left;
+}
+
+.page * {
+  font-family: "Times New Roman", Times, serif;
 }
 
 .hero {
@@ -114,13 +128,19 @@ p,
 li {
   color: #374151;
   font-size: 16px;
+  font-weight: 400;
   line-height: 1.65;
+}
+
+p strong,
+li strong {
+  font-weight: 400;
 }
 
 .subtitle {
   color: #1f2937;
   font-size: 18px;
-  font-weight: 600;
+  font-weight: 400;
 }
 
 .links {
@@ -188,6 +208,7 @@ li {
 
 .news-text {
   color: #374151;
+  font-weight: 400;
 }
 
 .publication-preview {
@@ -209,6 +230,7 @@ li {
 
 .work-desc {
   margin-bottom: 0;
+  font-weight: 400;
 }
 
 .venue-badge {
@@ -277,4 +299,5 @@ li {
     width: auto;
   }
 }
+
 </style>
