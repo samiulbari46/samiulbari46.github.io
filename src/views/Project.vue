@@ -1,10 +1,11 @@
 <template>
-  <main class="page">
-    <h1>Projects</h1>
-    <p class="intro">
-      Selected research and engineering projects in biomedical AI, efficient deep learning,
-      physiological modeling, and hardware acceleration.
-    </p>
+  <main class="page" style="font-family: 'Times New Roman', Times, serif;">
+  <h1>Projects</h1>
+
+  <p class="intro">
+    Selected research and engineering projects in biomedical AI,
+    efficient deep learning, physiological modeling, and hardware acceleration.
+  </p>
 
     <section class="project-list">
       <article class="project-card" v-for="project in projects" :key="project.name">
