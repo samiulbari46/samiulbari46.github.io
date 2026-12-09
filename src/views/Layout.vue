@@ -23,7 +23,7 @@
       <div class="col-3" style="margin: auto; text-align: center">
         <img
           src="../assets/Image_SamiulBari.png"
-          style="border-radius: 0; width: 70%"
+          style="border-radius: 0; margin-left: 0px; width: 70%"
         />
       </div>
       <div class="col" style="margin: auto">
