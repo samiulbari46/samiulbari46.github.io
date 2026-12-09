@@ -119,10 +119,10 @@
   <p style="font-family: 'Times New Roman', serif;
             font-size: 16px;
             margin-bottom: 10px;">
-    <p>Ph.D. Research Associate</p>
-    <p>Edge and Biomedical Intelligence (EBMI) Lab</p>
-    <p>Department of Electrical and Computer Engineering</p>
-    <p>University of Texas at El Paso</p>
+    Ph.D. Research Associate<br />
+    Edge and Biomedical Intelligence (EBMI) Lab<br />
+    Department of Electrical and Computer Engineering<br />
+    University of Texas at El Paso
   </p>
 
   <p style="font-family: 'Times New Roman', serif;
