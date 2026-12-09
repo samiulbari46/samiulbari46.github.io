@@ -3,7 +3,7 @@
     <a-layout-header>
       <a-menu mode="horizontal" :style="{ lineHeight: '64px' }">
         <router-link :to="{ name: 'home' }">
-          <a-menu-item key="1">Samiul Bari</a-menu-item>
+          <a-menu-item key="1">Home</a-menu-item>
         </router-link>
         <router-link :to="{ name: 'about' }">
           <a-menu-item key="8">About</a-menu-item>
