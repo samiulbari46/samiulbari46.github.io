@@ -111,7 +111,7 @@
         </div>
         <div style="margin-top: 20px; margin-left: 20px">
   <p style="font-family: 'Times New Roman', serif;
-            font-size: 24px;
+            font-size: 26px;
             margin-bottom: 5px;">
     <b>Samiul Bari</b>
   </p>
@@ -119,8 +119,10 @@
   <p style="font-family: 'Times New Roman', serif;
             font-size: 16px;
             margin-bottom: 10px;">
-    Ph.D. Student, Electrical and Computer Engineering
-    University of Texas at El Paso
+    <p>Ph.D. Research Associate</p>
+    <p>Edge and Biomedical Intelligence (EBMI) Lab</p>
+    <p>Department of Electrical and Computer Engineering</p>
+    <p>University of Texas at El Paso</p>
   </p>
 
   <p style="font-family: 'Times New Roman', serif;
